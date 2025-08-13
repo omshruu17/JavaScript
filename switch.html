@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script lang="javascript">
+        var a,b,c,op;
+
+        a=parseInt(prompt("Enter number 1:"));
+        b=parseInt(prompt("Enter number 2:"));
+        op=(prompt("Enter operator:"));
+
+        switch(op){
+            case "+":c=a+b;
+         document.write("<br>Addition="+c);
+            break;
+
+            case "-":c=a-b;
+         document.write("<br>Subtraction="+c);
+            break;
+
+            case "*":c=a*b;
+            document.write("<br>Multiplication="+c);
+            break;
+
+            case "/":c=a/b;
+            document.write("<br>Division="+c);
+            break;
+
+            default:alert("Invalid choice");
+            break;
+        }
+
+    </script>
+</body>
+</html>

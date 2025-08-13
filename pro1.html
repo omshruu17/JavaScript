@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script lang="javascript">
+
+        var prname,price,quantity,gst,gstcal,total,mul;
+
+
+        function product()
+        {
+
+            prname=document.getElementById("prname").value;
+          const price=parseInt(document.getElementById("price").value);
+            quantity=parseInt(document.getElementById("quantity").value);
+           const gst=parseInt(document.getElementById("slc").value);
+           // mul=price*quantity;
+          
+            const gstcal= (price* gst)*quantity / 100;
+            const total = price + gstcal;
+
+            document.getElementById("total").value=total;
+        }
+    </script>
+
+
+
+
+<p>Enter Product Name:<input type="text" id="prname"></p>
+<p>Enter Product Price:<input type="text" id="price"></p>
+<p>Enter product Quantity:<input type="text" id="quantity"></p>
+<p>Enter GST:<select id="slc">
+    <option value="0">--Select gst--</option>
+    <option value="1">5</option>
+    <option value="2">10</option>
+    <option value="3">15</option>
+</select></p>
+
+<button type="button" onclick="product()">TOTAL</button>
+<p>TOTAL:<input type="text" id="total"></p>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script lang="javascript">
+
+        var a,b,c,t,avg;
+
+        a=parseInt(prompt("Enter First Subject Marks(100):"));
+        b=parseInt(prompt("Enter Second Subject Marks(100):"));
+
+        c=parseInt(prompt("Enter Third Subject Marks(100):"));
+
+        t=a+b+c;
+
+        document.write("<br> Total="+t);
+
+        avg=(t/300)*100;
+
+        document.write("<br> Average="+avg);
+
+        if(a>75)
+    {
+            document.write("<br>Grade-A");
+    }
+    else if(a<75 &&a>60)
+{
+    document.write("<br>Grade B");
+
+}
+    else if(a>40 && a<60)
+{
+    document.write("<br>Grade C");
+}
+else{
+    document.write("<br><font color='red'size=10>Fail</font>");
+}
+    </script>
+</body>
+</html>
